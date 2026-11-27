@@ -1,0 +1,50 @@
+[
+  {
+    "question": "What is TCP and how does it establish a connection?",
+    "expected_answer": "TCP is a connection-oriented transport protocol that performs a three-way handshake (SYN, SYN-ACK, ACK) before exchanging data, and guarantees reliable, ordered delivery.",
+    "doc_name": "sample_document.pdf",
+    "expected_pages": [1]
+  },
+  {
+    "question": "What is UDP used for?",
+    "expected_answer": "UDP is a connectionless protocol used for live video streaming, online gaming, and DNS lookups, where low latency matters more than guaranteed delivery.",
+    "doc_name": "sample_document.pdf",
+    "expected_pages": [2]
+  },
+  {
+    "question": "What is the difference between TCP and UDP?",
+    "expected_answer": "TCP is connection-oriented and reliable but slower due to handshakes and retransmission; UDP is connectionless, faster, and does not guarantee delivery or ordering.",
+    "doc_name": "sample_document.pdf",
+    "expected_pages": [1, 2]
+  },
+  {
+    "question": "How does DNS resolve a domain name?",
+    "expected_answer": "A resolver checks its local cache, and on a miss queries root, then top-level domain, then authoritative name servers, caching the answer for its TTL.",
+    "doc_name": "sample_document.pdf",
+    "expected_pages": [3]
+  },
+  {
+    "question": "Which transport protocol does DNS typically use, and why?",
+    "expected_answer": "DNS typically uses UDP on port 53 for speed, falling back to TCP for larger responses such as zone transfers.",
+    "doc_name": "sample_document.pdf",
+    "expected_pages": [2, 3]
+  },
+  {
+    "question": "What HTTP methods are mentioned and what does a server respond with?",
+    "expected_answer": "GET, POST, PUT, and DELETE are mentioned; the server responds with a status code such as 200 OK or 404 Not Found, plus a body.",
+    "doc_name": "sample_document.pdf",
+    "expected_pages": [4]
+  },
+  {
+    "question": "What algorithm does OSPF use to compute routes?",
+    "expected_answer": "OSPF floods link-state advertisements so every router has a full topology map, then runs Dijkstra's shortest-path algorithm.",
+    "doc_name": "sample_document.pdf",
+    "expected_pages": [5]
+  },
+  {
+    "question": "What year was the first iPhone released?",
+    "expected_answer": "Not covered in the document.",
+    "doc_name": "sample_document.pdf",
+    "expected_pages": []
+  }
+]

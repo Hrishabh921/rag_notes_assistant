@@ -1,0 +1,17 @@
+[theme]
+base = "light"
+primaryColor = "#1F5F4A"
+backgroundColor = "#F8F8F5"
+secondaryBackgroundColor = "#EFF1EC"
+textColor = "#1C2321"
+font = "sans serif"
+
+[client]
+toolbarMode = "minimal"
+
+[server]
+# Matches MAX_FILE_SIZE_MB in rag_utils.py, so the uploader itself shows and enforces 50MB.
+maxUploadSize = 50
+
+[browser]
+gatherUsageStats = false

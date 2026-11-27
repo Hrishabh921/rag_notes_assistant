@@ -1,0 +1,3 @@
+# PDFs are binary: never convert their line endings (core.autocrlf would otherwise
+# rewrite a PDF made of ASCII-encoded streams and break its byte offsets).
+*.pdf binary
